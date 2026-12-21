@@ -14,7 +14,7 @@ from homeassistant.helpers import (
     label_registry as lr,
 )
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.warden.models import EntityRules
 from custom_components.warden.policy import compile_policy

@@ -8,12 +8,12 @@ from homeassistant.auth.mfa_modules import auth_mfa_module_from_config
 from homeassistant.auth.models import User
 from homeassistant.core import HomeAssistant
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.warden.const import DOMAIN
 from custom_components.warden.manager import WardenManager
 
-pytest_plugins = ("pytest_homeassistant_custom_component",)
+pytest_plugins = ("pytest_homeassistant",)
 
 CLIENT_ID = "https://example.com/app"
 
