@@ -15,7 +15,7 @@ A script served from `/warden_static/warden-prompt.js` runs on every page. It pr
 
 ## Auth groups
 
-Every managed user gets one Home Assistant auth group, with the id `warden-<user id>` and the name `Warden: <user name>`, holding their compiled policy. Unused ones are removed.
+Everyone whose access Warden limits (group members who aren't administrators, and anyone restricted for not setting up 2FA) gets one Home Assistant auth group, with the id `warden-<user id>` and the name `Warden: <user name>`, holding their compiled policy. Unused ones are removed.
 
 ## Storage
 
