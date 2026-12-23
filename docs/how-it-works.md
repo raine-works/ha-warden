@@ -6,6 +6,7 @@ Home Assistant already has a permission engine. It checks every state read and e
 
 - When someone joins their first group, Warden remembers their current role and replaces it with a personal Home Assistant auth group named `Warden: <user name>`, holding their compiled policy.
 - When they leave their last group, they get their old role back.
+- Home Assistant administrators keep their own role and full access. Only a 2FA requirement applies to them.
 - Members of an administrator group get the Home Assistant administrator group instead.
 - Restricted people (2FA required, grace period over) get a policy that denies everything.
 - The owner account is never managed.
